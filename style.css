@@ -1,0 +1,29 @@
+@font-face { font-family: Archivo; font-weight: 400; font-display: swap; src: url(fonts/archivo-latin-400.woff2) format("woff2"); }
+@font-face { font-family: Archivo; font-weight: 600; font-display: swap; src: url(fonts/archivo-latin-600.woff2) format("woff2"); }
+@font-face { font-family: Manrope; font-weight: 700; font-display: swap; src: url(fonts/manrope-latin-700.woff2) format("woff2"); }
+
+:root { color-scheme: light dark; --page: #f6f6f8; --ink: #1a211e; --muted: #535d58; --line: #d9dbe0; --link: #167343; }
+@media (prefers-color-scheme: dark) {
+  :root { --page: #000; --ink: #f1f4f2; --muted: #b7c0bc; --line: #3a403d; --link: #46ca83; }
+}
+
+* { box-sizing: border-box; }
+body { max-width: 680px; margin: 0 auto; padding: 32px 20px 24px; background: var(--page); color: var(--ink); font: 400 17px/1.6 Archivo, sans-serif; -webkit-font-smoothing: antialiased; overflow-wrap: break-word; }
+h1, h2 { font-family: Manrope, Archivo, sans-serif; font-weight: 700; letter-spacing: -0.017em; text-wrap: balance; }
+h1 { margin: 0 0 8px; font-size: clamp(30px, 6vw, 40px); line-height: 1.1; }
+h2 { margin: 40px 0 8px; font-size: 21px; line-height: 1.25; }
+p, ul, ol { margin: 0 0 16px; }
+ul, ol { padding-left: 22px; }
+li { margin-bottom: 6px; }
+b { font-weight: 600; }
+small { color: var(--muted); font-size: 15px; }
+h1 + small { display: block; margin-bottom: 32px; }
+a { color: var(--link); text-underline-offset: 3px; }
+:focus-visible { outline: 2px solid var(--link); outline-offset: 3px; border-radius: 4px; }
+img { display: block; }
+
+.logo { display: inline-block; margin-bottom: 40px; }
+footer { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 24px; margin-top: 64px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: 15px; }
+footer p { margin: 0; }
+.credit { overflow: hidden; }
+.credit img { width: 150px; height: 40px; margin: 0 -37px; object-fit: cover; }
