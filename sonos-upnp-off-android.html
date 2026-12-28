@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sonos with UPnP turned off: what still works on Android</title>
+<meta name="description" content="What the UPnP setting in the Sonos app does, and how to cast from Android when it is off.">
+<link rel="canonical" href="https://spingras.github.io/socast-site/sonos-upnp-off-android.html">
+<style>
+  :root { color-scheme: light dark; }
+  body { font: 17px/1.6 system-ui, sans-serif; max-width: 640px; margin: 48px auto; padding: 0 20px; background: #f3f3f1; color: #141414; }
+  h1 { font-size: 30px; letter-spacing: -0.5px; margin-bottom: 4px; }
+  h2 { font-size: 18px; margin-top: 32px; }
+  p, li { color: #3b3d3c; }
+  small { color: #6a6c6b; }
+  a { color: #0e7c7b; }
+  @media (prefers-color-scheme: dark) {
+    body { background: #0d0e0e; color: #edeeec; }
+    p, li { color: #c9cbc9; }
+    small { color: #8c8f8d; }
+    a { color: #3cc4bf; }
+  }
+</style>
+</head>
+<body>
+<h1>Sonos with UPnP turned off: what still works on Android</h1>
+<small>Last updated 2026-12-28</small>
+
+<p>Many Android apps that send sound to Sonos use UPnP. Sonos advises its users to turn UPnP off for security. After that, those apps no longer find or control the speakers. The Sonos apps for Windows and macOS also stop working, says <a href="https://support.sonos.com/en-gb/article/adjust-connection-security-settings">Sonos support</a>.</p>
+<h2>Where the setting is</h2>
+<p>In the Sonos app, open Account, Privacy &amp; Security, Connection Security. There you can turn UPnP on or off.</p>
+<h2>What works with UPnP off</h2>
+<p>Speakers with AirPlay can still receive sound over your own network. <a href="https://play.google.com/store/apps/details?id=app.socast.android">socast</a>, the Android app that we make, uses AirPlay first. So it can cast to these speakers with UPnP off.</p>
+<h2>What does not work</h2>
+<p>These older speakers have no AirPlay, and need UPnP: Play:1, Play:3, the first Play:5 and Playbar. For them, you must choose: keep UPnP off, or turn it on to cast from Android.</p>
+<h2>Check your own speaker</h2>
+<p>socast is free for 10 minutes per cast. Turn UPnP off, start a cast, and listen.</p>
+
+<h2>More help</h2>
+<ul>
+  <li><a href="android-audio-to-sonos.html">How to play Android phone audio on Sonos</a></li>
+  <li><a href="youtube-on-sonos-from-android.html">How to play YouTube on Sonos from Android</a></li>
+  <li><a href="./">Privacy policy of socast</a></li>
+</ul>
+<small>socast is an independent app and is not affiliated with Sonos, Inc. Sonos is a trademark of Sonos, Inc. Contact: <a href="mailto:hallo@spingras.io">hallo@spingras.io</a></small>
+</body>
+</html>
